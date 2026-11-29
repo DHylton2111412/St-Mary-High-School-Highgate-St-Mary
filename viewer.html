@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<!-- Group members: [Full names, IDs, lab days/times — complete before submission] -->
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Read-only Viewer | St. Mary High School</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header>
+
+        <div class="school-brand">
+            <img src="images/crest.jpg" alt="St. Mary High School Crest" class="school-crest">
+
+            <div>
+                <h1>St. Mary High School Portal</h1>
+                <p class="school-motto">Faith and Courage</p>
+            </div>
+        </div>
+        <nav><a href="index.html">Home</a><a href="about.html">About</a><a href="contact.html">Contact</a><a
+                href="login.html">Login</a></nav>
+    </header>
+    <main>
+        <h2>Read-only Viewer</h2><button id="logout">Sign out</button>
+        <section>
+            <h3>Search and reports</h3>
+
+            <form id="searchForm">
+                <label for="studentSearch">Search by Student Name or ID</label>
+                <input type="search" id="studentSearch" placeholder="Enter student name or ID">
+
+                <label for="viewerSemester">Filter by Semester</label>
+                <select id="viewerSemester">
+                    <option value="all">All Semesters</option>
+                    <option value="1">Semester 1</option>
+                    <option value="2">Semester 2</option>
+                </select>
+
+                <label for="viewerStatus">Payment Status</label>
+                <select id="viewerStatus">
+                    <option value="all">All Statuses</option>
+                    <option value="Paid">Paid</option>
+                    <option value="Pending">Pending</option>
+                    <option value="Outstanding">Outstanding</option>
+                    <option value="none">No Financial Record</option>
+                </select>
+
+                <button type="submit">Search</button>
+                <button type="reset">Clear Filters</button>
+            </form>
+
+            <h3>Search Results</h3>
+
+            <button type="button" id="printViewer">
+                Print Search Results
+            </button>
+
+
+            <p id="resultCount"></p>
+
+            <div id="searchResults"></div>
+        </section>
+    </main>
+
+    <footer>
+        St. Mary High School | Highgate, St. Mary, Jamaica
+
+        <footer>
+            St. Mary High School | Highgate, St. Mary, Jamaica
+            <p>Educational Demonstration Portal | 2026</p>
+        </footer>
+
+        <script src="js/storage.js"></script>
+        <script src="js/auth.js"></script>
+        <script>requireRole("viewer");</script>
+        <script src="js/viewer.js"></script>
+</body>
+
+</html>

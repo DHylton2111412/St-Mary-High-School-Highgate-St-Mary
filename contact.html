@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<!-- Group members: [Full names, IDs, lab days/times — complete before submission] -->
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Contact Us | St. Mary High School</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header>
+
+        <div class="school-brand">
+            <img src="images/crest.jpg" alt="St. Mary High School Crest" class="school-crest">
+
+            <div>
+                <h1>St. Mary High School Portal</h1>
+                <p class="school-motto">Faith and Courage</p>
+            </div>
+        </div>
+        <nav><a href="index.html">Home</a><a href="about.html">About</a><a href="contact.html">Contact</a><a
+                href="login.html">Login</a></nav>
+    </header>
+    <main>
+
+        <h2>Contact St. Mary High School</h2>
+
+        <section class="contact-details">
+            <h3>Get in Touch</h3>
+
+            <p>For enquiries regarding admissions, academics,
+                school activities and administrative services,
+                please contact the school.</p>
+
+            <h4>School Address</h4>
+            <p>St. Mary High School<br>
+                Highgate P.O.<br>
+                St. Mary, Jamaica</p>
+
+            <h4>Telephone</h4>
+            <p>
+                <a href="tel:+18769922311">(876) 992-2311</a>
+            </p>
+            <p>
+                <a href="tel:+18769922414">(876) 992-2414</a>
+            </p>
+
+            <h4>Email Address</h4>
+            <p>
+                <a href="mailto:stmaryhighschool@cwjamaica.com">
+                    stmaryhighschool@cwjamaica.com
+                </a>
+            </p>
+
+            <a class="button"
+                href="https://www.google.com/maps/search/?api=1&query=St+Mary+High+School+Highgate+Jamaica"
+                target="_blank" rel="noopener">
+                Find Us on Google Maps
+            </a>
+        </section>
+
+        <section>
+            <h3>Send Us a Message</h3>
+
+            <p>This is an educational demonstration form.
+                Messages are not sent to the actual school.</p>
+
+            <form id="contactForm">
+
+                <label for="contactName">Full Name</label>
+                <input type="text" id="contactName" name="name" required minlength="2">
+
+                <label for="contactEmail">Email Address</label>
+                <input type="email" id="contactEmail" name="email" required>
+
+                <label for="contactPhone">Telephone Number</label>
+                <input type="tel" id="contactPhone" name="phone" pattern="[0-9+\s\(\)\-]{7,20}"
+                    placeholder="876-555-0100" required>
+
+                <label for="enquiry">Enquiry Type</label>
+                <select id="enquiry" name="enquiry" required>
+                    <option value="">Select Enquiry Type</option>
+                    <option value="Admissions">Admissions</option>
+                    <option value="Academics">Academics</option>
+                    <option value="School Fees">School Fees</option>
+                    <option value="Technical Support">Technical Support</option>
+                    <option value="General Enquiry">General Enquiry</option>
+                </select>
+
+                <label for="contactMessage">Message</label>
+                <textarea id="contactMessage" name="message" rows="6" minlength="10" required></textarea>
+
+                <button type="submit">Submit Message</button>
+
+            </form>
+
+            <p id="status" role="status"></p>
+        </section>
+    </main>
+
+    <footer>
+        St. Mary High School | Highgate, St. Mary, Jamaica
+        <p>Educational Demonstration Portal | 2026</p>
+    </footer>
+    <script src="js/contact.js"></script>
+</body>
+
+</html>

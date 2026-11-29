@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<!-- Group members: [Full names, IDs, lab days/times — complete before submission] -->
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Teacher Dashboard | St. Mary High School</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header>
+
+        <div class="school-brand">
+            <img src="images/crest.jpg" alt="St. Mary High School Crest" class="school-crest">
+
+            <div>
+                <h1>St. Mary High School Portal</h1>
+                <p class="school-motto">Faith and Courage</p>
+            </div>
+        </div>
+        <nav><a href="index.html">Home</a><a href="about.html">About</a><a href="contact.html">Contact</a><a
+                href="login.html">Login</a></nav>
+    </header>
+    <main>
+        <h2>Teacher Dashboard</h2><button id="logout">Sign out</button>
+        <section>
+            <h3>Subject selection</h3>
+
+            <form id="subjectForm">
+                <label for="teacherSubject">Select Subject</label>
+                <select id="teacherSubject" required>
+                    <option value="">Select Subject</option>
+                    <option value="Mathematics">Mathematics</option>
+                    <option value="English">English</option>
+                    <option value="Science">Science</option>
+                    <option value="Information Technology">
+                        Information Technology
+                    </option>
+                    <option value="Social Studies">Social Studies</option>
+                </select>
+
+                <label for="teacherSemester">Select Semester</label>
+                <select id="teacherSemester" required>
+                    <option value="">Select Semester</option>
+                    <option value="1">Semester 1</option>
+                    <option value="2">Semester 2</option>
+                </select>
+
+                <button type="submit">Load Students</button>
+            </form>
+        </section>
+        <section>
+            <h3>Grade entry</h3>
+
+            <p id="selectedSubject">Please select a subject and semester.</p>
+
+            <form id="batchGradeForm">
+                <table id="teacherGradeTable">
+                    <thead>
+                        <tr>
+                            <th>Student ID</th>
+                            <th>Student Name</th>
+                            <th>Semester</th>
+                            <th>Grade (%)</th>
+                        </tr>
+                    </thead>
+                    <tbody id="teacherGradeBody">
+                    </tbody>
+                </table>
+
+                <button type="submit">Save All Grades</button>
+            </form>
+        </section>
+        <section>
+            <h3>Report cards</h3>
+
+            <form id="reportForm">
+                <label for="reportStudent">Select Student</label>
+                <select id="reportStudent" required>
+                    <option value="">Select a Student</option>
+                </select>
+
+                <button type="submit">Generate Report Card</button>
+            </form>
+
+            <div id="reportCard" hidden>
+                <h2>Student Report Card</h2>
+
+                <p>Student ID: <strong id="reportId"></strong></p>
+                <p>Student Name: <strong id="reportName"></strong></p>
+                <p>Semester: <strong id="reportSemester"></strong></p>
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Subject</th>
+                            <th>Grade (%)</th>
+                            <th>Result</th>
+                        </tr>
+                    </thead>
+                    <tbody id="reportTableBody">
+                    </tbody>
+                </table>
+
+                <h3>Academic Summary</h3>
+
+                <p>Average Grade: <strong id="reportAverage"></strong></p>
+                <p>Subjects Passed: <strong id="reportPassed"></strong></p>
+                <p>Subjects Failed: <strong id="reportFailed"></strong></p>
+                <p>Overall Result: <strong id="reportResult"></strong></p>
+
+                <button type="button" id="printReport">
+                    Print Report Card
+                </button>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        St. Mary High School | Highgate, St. Mary, Jamaica
+
+        <footer>
+            St. Mary High School | Highgate, St. Mary, Jamaica
+            <p>Educational Demonstration Portal | 2026</p>
+        </footer>
+
+        <script src="js/storage.js"></script>
+        <script src="js/auth.js"></script>
+        <script>requireRole("teacher");</script>
+        <script src="js/teacher.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<!-- Group members: [Full names, IDs, lab days/times — complete before submission] -->
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Login | St. Mary High School</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header>
+
+        <div class="school-brand">
+            <img src="images/crest.jpg" alt="St. Mary High School Crest" class="school-crest">
+
+            <div>
+                <h1>St. Mary High School Portal</h1>
+                <p class="school-motto">Faith and Courage</p>
+            </div>
+        </div>
+        <nav><a href="index.html">Home</a><a href="about.html">About</a><a href="contact.html">Contact</a><a
+                href="login.html">Login</a></nav>
+    </header>
+    <main>
+
+        <section class="login-card">
+
+            <img src="images/crest.jpg" alt="St. Mary High School Crest" class="login-crest">
+
+            <h2>Welcome Back</h2>
+
+            <p class="login-subtitle">
+                Sign in to your school portal
+            </p>
+
+            <form id="loginForm">
+
+                <label for="username">Username</label>
+                <input type="text" id="username" placeholder="Enter your username" autocomplete="username" required>
+
+                <label for="password">Password</label>
+                <input type="password" id="password" placeholder="Enter your password" autocomplete="current-password"
+                    required>
+
+                <button type="submit">Sign In</button>
+
+            </form>
+
+            <p id="status" role="status"></p>
+
+            <div class="login-info">
+                <p>Administrator | Teacher | Authorized Viewer</p>
+
+                <p>Educational Demonstration Portal</p>
+
+                <small>Use demonstration credentials only.
+                    Do not enter personal passwords.</small>
+            </div>
+
+        </section>
+    </main>
+
+    <footer>
+        St. Mary High School | Highgate, St. Mary, Jamaica
+        <p>Educational Demonstration Portal | 2026</p>
+    </footer>
+    <script src="js/storage.js"></script>
+    <script src="js/auth.js"></script>
+</body>
+
+</html>
