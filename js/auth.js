@@ -14,4 +14,3 @@ function requireRole(role){
 }
 const logout = document.getElementById("logout");
 if(logout) logout.addEventListener("click", function(){sessionStorage.removeItem("schoolPortal.role");location.replace("login.html");});
-// TODO: replace the example users with the agreed mock user records and test all role routes.

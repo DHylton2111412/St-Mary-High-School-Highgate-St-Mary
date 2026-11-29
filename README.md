@@ -23,7 +23,7 @@ School Motto: Faith and Courage
 - Session Storage
 - Visual Studio Code
 - GitHub
-- GitHub Pages (planned hosting)
+- GitHub Pages 
 
 ## Website Features
 
@@ -124,11 +124,13 @@ School Motto: Faith and Courage
 | Member 4 | Teacher Workflow Development |
 | Member 5 | Financial Management and Reporting |
 
+
 ## Website Links
 
-GitHub Repository: To be added
+- [GitHub Repository](https://github.com/DHylton2111412/St-Mary-High-School-Highgate-St-Mary)
 
-Live Website: To be added
+- [Live St. Mary High School Portal](https://dhylton2111412.github.io/St-Mary-High-School-Highgate-St-Mary/)
+
 
 ## References and Image Credits
 
