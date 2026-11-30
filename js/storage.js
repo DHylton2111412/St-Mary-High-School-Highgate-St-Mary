@@ -1,4 +1,3 @@
-// Group members: [Full names, IDs, lab days/times — complete before submission]
 // Example shared storage helpers. Use mock data only.
 function readData(key, fallback = []) {
   const raw = localStorage.getItem("schoolPortal." + key);
